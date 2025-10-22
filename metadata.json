@@ -1,0 +1,5 @@
+{
+  "name": "Interactive School Calendar",
+  "description": "An interactive web application that displays a school academic calendar. Users can add custom events and color-code specific dates through a settings panel.",
+  "requestFramePermissions": []
+}
